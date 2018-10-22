@@ -20,20 +20,20 @@ The Bunny Library bring modules that carry specific features. Here is the comple
 - [Container](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=container): Bring data containers. ([astack](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=astack) [a stack fully on stack],[bitfield](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=bitfield), [list](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=list), [map](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=map), [pool](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=pool) [a fixed size collection with fast insertion, fast deletion and fast full browsing], [queue](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=queue), [stack](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=stack), [vector](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=vector))
 - [Context](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=context): A collection of event handlers and libraries that can be anything and all structures to define new ones.
 - [Error](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=error): functions to activate, deactivate logs or filter them, to retrieve error messages and codes.
-- Events: setters for event callbacks and main time-locked loop.
-- FixedPoint: fixed point arithmetic tools.
-- Graphics: Basic drawing types and functions: pixels, lines, polygon, geometry, square, circle, GPU pictures, CPU pictures.
-- Hardware: Module for the Velleman VM110N board control. (require libusb)
-- Hash: Bring weak hashes functions.
-- History: Functions and structures to store datas at specific time and edit the chronology. (For online games)
-- Misc: Anything: Load, save a file. Base64. String split, useful macros. Stuff.
-- Monitor: Add variables addresses and print them when required. A runtime debugger-free debugging tool that can be embedded.
-- Network: An easy TCP server and client that can be integrated to the event loop.
-- Parsing: parsing tools.
-- Placement: Structure and macros to represent element in space.
-- Plugin: Load dynamic libraries, retrieve symbols, automatically links specifically structured libraries to the configuration data tree.
-- Security: Bring weak ciphering functions. To use to cipher unimportant stuff like game ressources.
-- Shader: Bring shader functions and predefined shaders and configuration functions. (Color spreading shader, normal map shader, screen tweaking shader [blur, color shift, etc.])
+- [Events](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=events): setters for event callbacks and main time-locked loop.
+- [FixedPoint](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=fixedpoint): fixed point arithmetic tools.
+- [Graphics](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=graphics): Basic drawing types and functions: pixels, lines, polygon, geometry, square, circle, GPU pictures, CPU pictures.
+- [Hardware](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=hardware): Module for the Velleman VM110N board control. (require libusb)
+- [Hash](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=hash): Bring weak hashes functions.
+- [History](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=history): Functions and structures to store datas at specific time and edit the chronology. (For online games)
+- [Misc](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=misc): Anything: Load, save a file. Base64. String split, useful macros. Stuff.
+- [Monitor](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=monitor): Add variables addresses and print them when required. A runtime debugger-free debugging tool that can be embedded.
+- [Network](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=network): An easy TCP server and client that can be integrated to the event loop.
+- [Parsing](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=parsing): parsing tools.
+- [Placement](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=placement): Structure and macros to represent element in space.
+- [Plugin](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=plugin): Load dynamic libraries, retrieve symbols, automatically links specifically structured libraries to the configuration data tree. Also bring a runtime function call builder. (require libffcall)
+- [Security](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=security): Bring weak ciphering functions. To use to cipher unimportant stuff like game ressources.
+- [Shader](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=shader): Bring shader functions and predefined shaders and configuration functions. (Color spreading shader, normal map shader, screen tweaking shader [blur, color shift, etc.])
 - Sound: Bring sound effects and music functions.
 - Sound Manager: Bring a centralized volume and effects manager.
 - Sound Sprite: Bring a way to treat musics as sound effects collection and bring a memory efficient fashion to bring a lot of dialogues in a game.
