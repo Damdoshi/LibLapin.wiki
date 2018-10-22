@@ -34,15 +34,15 @@ The Bunny Library bring modules that carry specific features. Here is the comple
 - [Plugin](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=plugin): Load dynamic libraries, retrieve symbols, automatically links specifically structured libraries to the configuration data tree. Also bring a runtime function call builder. (require libffcall)
 - [Security](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=security): Bring weak ciphering functions. To use to cipher unimportant stuff like game ressources.
 - [Shader](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=shader): Bring shader functions and predefined shaders and configuration functions. (Color spreading shader, normal map shader, screen tweaking shader [blur, color shift, etc.])
-- Sound: Bring sound effects and music functions.
-- Sound Manager: Bring a centralized volume and effects manager.
-- Sound Sprite: Bring a way to treat musics as sound effects collection and bring a memory efficient fashion to bring a lot of dialogues in a game.
-- Sprite: Bring an animated graphic clip with specifics animations described. Bring a "dressed sprite", that means a combination of several sprites into a single one.
-- Text: Bring a textbox graphic item.
-- Threads: Multithreading functions.
+- [Sound](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=sound): Bring sound effects and music functions.
+- [Sound Manager](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=sound_manager): Bring a centralized volume and effects manager.
+- [Sound Sprite](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=sound_sprite): Bring a way to treat musics as sound effects collection and bring a memory efficient fashion to bring a lot of dialogues in a game.
+- [Sprite](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=sprite): Bring an animated graphic clip with specifics animations described. Bring a "dressed sprite", that means a combination of several sprites into a single one.
+- [Text](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=text): Bring a textbox graphic item.
+- [Threads](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=threads): Multithreading functions.
 - Tilemap: A tilemap  graphic element compatible with Tiled Level Editor configuration format.
-- Unix: Some specific to unix funtions (a better popen)
-- Window: Bring the Window object and screen specific functions.
+- [Unix](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=unix): Some specific to unix funtions (a better popen)
+- [Window](http://hangedbunnystudio.com/sub/liblapin/index.php?pag=4&doc=manual&mod=window): Bring the Window object and screen specific functions.
 
 ### Contexts
 
