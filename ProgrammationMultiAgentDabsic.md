@@ -1,4 +1,4 @@
-Comment implémenter la programmation multi-agent: ramener les processus en réseau a des threads et exploiter un mecanisme de promesse de valeur.
+Comment implémenter la programmation multi-agent: penser les processus en réseau comme des threads et exploiter un mecanisme de promesse de valeur pour cacher leur existence et les difficultés qu'ils induisent.
 
 Exemple:
 L'agent A manipule c
