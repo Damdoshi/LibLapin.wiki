@@ -1,3 +1,5 @@
+# Programmation multi agent en réseau
+
 Comment implémenter la programmation multi-agent: penser les processus en réseau comme des threads et exploiter un mecanisme de promesse de valeur pour cacher leur existence et les difficultés qu'ils induisent.
 
 ---------------------
@@ -25,3 +27,18 @@ Si on veut "garder en mémoire" une suite d'opération, il faut faire une foncti
 Il est peut etre possible a l'aide de ce mecanisme de faire de la programmation réseau sans avoir a prendre en considération le moindre aspect réseau, voir sans avoir a prendre en considération la programmation concurrente du tout... enfin, je suis peut etre trop optimiste <3
 
 Mais si c'était possible, cela serait un nouveau niveau de "hauteur" pour un langage de programmation, à ma connaissance réduite, évidemment... le premier langage réseau?
+
+# Surcharge d'opérateur
+
+Il en faut. Pour faire des opérations entre vecteur, par exemple... Quitte a ce que cela soit très codifié.
+Il serait interessant de permettre de créer des nouveaux opérateurs.
+
+# Pack/Unpack
+
+Peut remplacer le polymorphisme paramétrique ou le completer.
+
+X=5
+Y=7
+Position = [X=X, Y=Y] ' On créer un packet => Cela revient a faire de Position un noeud Dabsic. Ca coule de source
+Pixel(X, Y) 'On appelle la fonction pixel avec ses deux paramètres
+Pixel(Position) 'On l'appelle avec un type a priori invalide, mais dont le contenu matche les paramètres
