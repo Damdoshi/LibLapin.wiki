@@ -28,7 +28,7 @@ Il est peut etre possible a l'aide de ce mecanisme de faire de la programmation 
 
 Mais si c'était possible, cela serait un nouveau niveau de "hauteur" pour un langage de programmation, à ma connaissance réduite, évidemment... le premier langage réseau?
 
-# Surcharge d'opérateur
+# Surcharge d'opérateur
 
 Il en faut. Pour faire des opérations entre vecteur, par exemple... Quitte a ce que cela soit très codifié.
 Il serait interessant de permettre de créer des nouveaux opérateurs.
